@@ -1,16 +1,42 @@
-## Hi there 👋
+# Pulse Reach Media
 
-<!--
-**pulse-reach-media/pulse-reach-media** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Official website of Pulse Reach Media – a performance-driven influencer marketing agency.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Pulse Reach Media connects D2C brands with high-converting creators to drive measurable revenue growth.
+
+We specialize in:
+- Influencer sourcing
+- Campaign strategy
+- Creator negotiation
+- Performance tracking
+- ROI-focused campaign execution
+
+## Mission
+
+Our mission is to remove friction between brands and creators through transparent, data-driven partnerships.
+
+## Services
+
+- Influencer Acquisition
+- Campaign Management
+- Analytics & Reporting
+- Creator Network Expansion
+
+## Website
+
+Live Website:
+https://pulse-reach-media.github.io/pulse-reach-media/
+
+(Replace with your real link after deployment)
+
+## Contact
+
+For brand inquiries:
+Email: hello@pulsereachmedia.com
+Instagram: @pulsereachmedia
+
+---
+
+© 2026 Pulse Reach Media. All rights reserved.

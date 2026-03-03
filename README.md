@@ -34,7 +34,7 @@ https://pulse-reach-media.github.io/pulse-reach-media/
 ## Contact
 
 For brand inquiries:
-Email: hello@pulsereachmedia.com
+Email: pulse.reach.media.og@gmail.com
 Instagram: @pulsereachmedia
 
 ---
